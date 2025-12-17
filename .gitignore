@@ -12,6 +12,7 @@ Properties/
 *.sln.docstates
 bin
 obj
+*.json
 launchSettings.json
 
 # User-specific files (MonoDevelop/Xamarin Studio)
@@ -367,3 +368,4 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 /.idea
+/.vscode
